@@ -1,5 +1,5 @@
 Dit onderwerp gaat over docker gaan, ik ga uitlegen wat docker is en wat het inhoud.
-Ik ga je ook vertellen waarom je dit zou gebruiken, hoe docker werkt en waarom het better is dan een vm.
+Ik ga je ook vertellen waarom je dit zou gebruiken, hoe docker werkt en waarom het better is dan een vm(virtueele machine).
 
 Docker is een softwareontwikkeling waarmee mensen applicaties kunnen bouwen, verzenden en uitvoeren in containers. 
 Deze containers bevatten alles wat een applicatie nodig heeft om te draaien, inclusief de benodigde code, runtime, systeemgereedschappen en bibliotheken.
