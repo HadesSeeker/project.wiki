@@ -1,6 +1,8 @@
-Welcome bij mijn wiki.
+# **Welcome bij mijn wiki.**
 
 Hier ga ik wat uitleg geven over bepaalde onderwerpen.
 Ik hoop dat dit je helpt met die onderwerpen will je andere kan je het altijd is vragen.
 
 allezins bedankt om het te lezen als je dat hebt gedaan.
+
+## **Inleiding:**
