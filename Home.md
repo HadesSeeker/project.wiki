@@ -6,3 +6,4 @@ Ik hoop dat dit je helpt met die onderwerpen will je andere kan je het altijd is
 allezins bedankt om het te lezen als je dat hebt gedaan.
 
 ## **Inleiding:**
+[Docker](https://github.com/HadesSeeker/project/wiki/1.0-Docker)
