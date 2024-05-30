@@ -9,3 +9,4 @@ allezins bedankt om het te lezen als je dat hebt gedaan.
 * [Docker](https://github.com/HadesSeeker/project/wiki/1.0-Docker)
 * [CMS](https://github.com/HadesSeeker/project/wiki/2.0-CMS)
 * [MongoDB database](https://github.com/HadesSeeker/project/wiki/3.0-MongoDB-databank)
+* [CI CD](https://github.com/HadesSeeker/project/wiki/4.0-CI-CD)
