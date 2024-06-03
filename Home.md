@@ -25,6 +25,7 @@ Ontdek de wereld van Content Management Systems en hoe ze de manier veranderen w
 ### **3. MongoDB Database**
 Alles wat je moet weten over het opzetten en beheren van een MongoDB database.
 * [Inleiding tot MongoDB](https://github.com/HadesSeeker/project/wiki/3.0-MongoDB-databank)
+* [NoSQL vs SQL](https://github.com/HadesSeeker/project/wiki/3.3-NoSQL-vs-SQL)
 * [Installatie en Configuratie](https://github.com/HadesSeeker/project/wiki/3.1-MongoDB-install)
 * [CRUD-operaties in MongoDB](https://github.com/HadesSeeker/project/wiki/3.2-MongoDB-werking)
 
