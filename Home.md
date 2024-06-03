@@ -9,21 +9,24 @@ Bedankt voor het lezen en ik hoop dat je de informatie nuttig vindt!
 ### **1. Docker**
 Leer hoe je Docker installeert, configureert en gebruikt voor het beheren van containers.
 * [Inleiding tot Docker](https://github.com/HadesSeeker/project/wiki/1.0-Docker)
-* [Belangrijke Docker-commando's](https://github.com/HadesSeeker/project/wiki/1.1-Docker-Commands)
-* [Werken met Docker Compose](https://github.com/HadesSeeker/project/wiki/1.2-Docker-Compose)
-* [Gebruik van Dockerfiles](https://github.com/HadesSeeker/project/wiki/1.3-Dockerfile)
+* [Verschillende componenten](https://github.com/HadesSeeker/project/wiki/1.1-docker-componenten)
+* [Docker VS Virtuele Machine](https://github.com/HadesSeeker/project/wiki/1.2-docker-vs-virtuele-machine)
+* [Docker installatie instructie](https://github.com/HadesSeeker/project/wiki/1.3-Docker-Installatie-Instructie)
+* [Belangrijke Docker-commando's](https://github.com/HadesSeeker/project/wiki/1.4-Commando's)
+* [Gebruik van Dockerfiles en compose](https://github.com/HadesSeeker/project/wiki/1.5-Dockerfile-en-compose)
 
 ### **2. Content Management Systems (CMS)**
 Ontdek de wereld van Content Management Systems en hoe ze de manier veranderen waarop we websites maken en beheren.
 * [Inleiding tot CMS](https://github.com/HadesSeeker/project/wiki/2.0-CMS)
 * [Werken met Drupal](https://github.com/HadesSeeker/project/wiki/2.1-Drupal)
-* [Vergelijking van verschillende CMS-platforms](https://github.com/HadesSeeker/project/wiki/2.2-CMS-Comparison)
+* [opstart intructie](https://github.com/HadesSeeker/project/wiki/2.2-Opstart-instructies)
+* [CV via drupal](https://github.com/HadesSeeker/project/wiki/2.3-CV-via-drupal)
 
 ### **3. MongoDB Database**
 Alles wat je moet weten over het opzetten en beheren van een MongoDB database.
 * [Inleiding tot MongoDB](https://github.com/HadesSeeker/project/wiki/3.0-MongoDB-databank)
-* [Installatie en configuratie](https://github.com/HadesSeeker/project/wiki/3.1-Installatie-en-configuratie)
-* [CRUD-operaties in MongoDB](https://github.com/HadesSeeker/project/wiki/3.2-CRUD-operaties)
+* [Installatie en configuratie](https://github.com/HadesSeeker/project/wiki/3.1-MongoDB-install)
+* [CRUD-operaties in MongoDB](https://github.com/HadesSeeker/project/wiki/3.2-MongoDB-werking)
 
 ### **4. Continuous Integration / Continuous Deployment (CI/CD)**
 Krijg inzicht in de principes van CI/CD en hoe je ze kunt toepassen om de levering van software te automatiseren.
